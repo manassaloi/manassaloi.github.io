@@ -24,6 +24,6 @@ Here is what I actually care about now:
 
 2. The lowest possible abstraction. I want practitioner deep-dives. I want to watch the best people actually build and walk through their process:
 
-* The details behind designing a composer window (h/t Pablo Stanley)
-* A brand designer explaining why they chose a specific font (The $50,000 Brand Design Sprint on Sneak Peek)
-* How creators and artists find inspiration (Source Material by Figma)
+   * The details behind designing a composer window (h/t Pablo Stanley)
+   * A brand designer explaining why they chose a specific font (The $50,000 Brand Design Sprint on Sneak Peek)
+   * How creators and artists find inspiration (Source Material by Figma)
