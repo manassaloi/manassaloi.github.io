@@ -54,7 +54,7 @@
 .prose,
 .clips {
   font-family: var(--mono);
-  font-size: var(--text-body);
+  font-size: var(--text-prose);
   line-height: 1.72;
   max-width: 62ch;
   color: var(--fg);
@@ -71,8 +71,8 @@
   em { font-style: italic; }
 
   // Headings step down one level at a time. The top level a post uses is the red label, the level
-  // under it is a plain line at body size, and the one under that is a grey label. Most posts use a
-  // single level, so most headings are the red label.
+  // under it is a plain line the size of the text, and the one under that is a grey label. Most posts
+  // use a single level, so most headings are the red label.
   h2, h3, h4 {
     font-family: var(--mono);
     font-weight: 400;
@@ -88,7 +88,7 @@
   &:where(:has(h2)) h3,
   &:where(:has(h2):not(:has(h3))) h4,
   &:where(:not(:has(h2)):has(h3)) h4 {
-    font-size: var(--text-body);
+    font-size: var(--text-prose);
     letter-spacing: 0;
     text-transform: none;
     color: var(--fg);

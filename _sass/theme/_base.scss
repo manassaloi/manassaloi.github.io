@@ -14,11 +14,13 @@
   --display: "Gambarino", ui-serif, Georgia, serif;
   --mono: "Lilex", ui-monospace, "SF Mono", Menlo, monospace;
   // Type scale: every font size in the theme is one of these. In rem, so text follows the reader's
-  // browser text size. Lilex has three sizes. Gambarino has four steps, and on phones each display
-  // element drops one step.
-  --text-body: 0.875rem;   // 14px: body, posts, lists, nav
+  // browser text size. Lilex has three sizes: 16px for posts and book notes, 14px around them, and
+  // 12px for small text, never smaller. Gambarino has four steps, and on phones each display element
+  // drops one step.
+  --text-prose: 1rem;      // 16px: post and book-note text, read at length
+  --text-body: 0.875rem;   // 14px: lists, nav and the text of every other page
   --text-small: 0.75rem;   // 12px: post details, notes, counts, job dates, shipped lists
-  --text-label: 0.6875rem; // 11px: list dates, uppercase labels
+  --text-label: 0.75rem;   // 12px: list dates, uppercase labels
   --title-1: 6rem;         // 96px: the wordmark
   --title-2: 4rem;         // 64px: post and book-note titles; the wordmark on phones
   --title-3: 2.75rem;      // 44px: section names; titles on phones
