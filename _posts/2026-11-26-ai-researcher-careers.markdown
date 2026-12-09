@@ -5,14 +5,13 @@ title:  "26,000 AI researcher careers"
 
 For the last six years, top AI researchers have moved between OpenAI, Anthropic, Google DeepMind, Meta, xAI and newer labs. Most went back and forth, took nine-figure offers, while a few stayed back. 
 
-Who played it right: the people who were loyal or the job hoppers?
+So who played it right: the people who were loyal or the job hoppers?
 
 To answer this we tested every path.
 
 Note: We is doing a lot of heavy lifting here, it is mostly Claude, Gemini, and Grok.
 
 We took one researcher who starts work in January 2020 and modelled every career they could have had across eight employers up to today. That comes to 25,756 paths, and we valued each one as of 25 November 2026.
-
 
 The best path had exactly one move in it: Start at OpenAI in 2020, join Anthropic in July 2021 and never leave, and your equity would be worth about $797M today. Staying at OpenAI the whole time gets you about $104M, and staying at Google about $16M. 
 

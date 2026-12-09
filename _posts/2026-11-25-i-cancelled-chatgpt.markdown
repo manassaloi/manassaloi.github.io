@@ -3,9 +3,11 @@ layout: post
 title:  "I cancelled my ChatGPT sub"
 ---
 
-Foundation model labs have a massive moat problem. And that is the reason ANT stock is crashing now that Gemini Neon is out and insiders are dumping.
+I think foundation model labs have a massive moat problem. And that is the reason ANT stock is crashing now that Gemini Neon is out and insiders are dumping.
 
-The only thing keeping users on a subscription is one question: "Is your model currently the best?" The moment you slip, people churn.
+The only thing keeping users on a subscription is one question: "Is your model currently the best?" 
+
+The moment you slip, people churn.
 
 Here's how that played out at my company over the last few months:
 
