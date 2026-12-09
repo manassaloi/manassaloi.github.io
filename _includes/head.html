@@ -2,9 +2,9 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  {%- comment -%} Dark from the very first frame: the browser paints a dark canvas (and tints its own bars) before the stylesheet arrives, so a slow load never flashes white. {%- endcomment %}
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#0a0a0a">
+  {%- comment -%} Light only, from the very first frame: the browser keeps its canvas, scrollbars and form controls light even on a device set to dark mode, and tints its own bars to match the page. The theme colour matches --bg in _sass/theme/_base.scss. {%- endcomment %}
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fdfdfd">
   {%- seo -%}
   {%- comment -%} The stylesheet carries both fonts (see assets/css/style.scss), so there are no font requests to wait on. ?v= is the build time, so each deploy gets a fresh link and browsers never pair a new page with cached old styles. {%- endcomment %}
   <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}?v={{ site.time | date: "%s" }}">

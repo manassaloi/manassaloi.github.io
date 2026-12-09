@@ -14,8 +14,9 @@
   position: fixed;
   z-index: 1;
   pointer-events: none;
-  // Blend the whole layer with the page, so the inverted paper melts into the background.
-  mix-blend-mode: lighten;
+  // Blend the whole layer with the page: multiply drops the drawings' white paper into the
+  // background and leaves the ink as drawn. No filter on the drawings: any tint shows the paper's edge.
+  mix-blend-mode: multiply;
   left: var(--col);
   right: max(var(--edge), env(safe-area-inset-right, 0px));
   top: calc(var(--edge) + 44px + env(safe-area-inset-top, 0px));
@@ -33,8 +34,6 @@
     height: 85%;
     object-fit: contain;
     object-position: right bottom;
-    // Paper goes black, ink goes cream.
-    filter: invert(1) sepia(0.35) brightness(0.9);
     opacity: 0;
     transition: opacity 0.22s ease;
   }

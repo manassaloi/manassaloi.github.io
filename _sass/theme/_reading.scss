@@ -67,7 +67,7 @@
     @include hover { &:hover { color: var(--red); border-color: var(--red); } }
   }
 
-  strong { font-weight: 400; color: #fff; }
+  strong { font-weight: 400; color: var(--strong); }
   em { font-style: italic; }
 
   // Headings step down one level at a time. The top level a post uses is the red label, the level

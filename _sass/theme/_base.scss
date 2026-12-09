@@ -4,11 +4,13 @@
 @use "hover" as *;
 
 :root {
-  --bg: #0a0a0a;
-  --fg: #e5dece;
-  --muted: #7f7a6e;
-  --line: #1f1d1a;
-  --red: #ff0000;
+  // Light only, on a near-white with no tint, so the greys carry no tint either.
+  --bg: #fdfdfd;
+  --fg: #1e1e1e;    // 16.4:1 on --bg
+  --muted: #545454; // 7.4:1, so dates and labels stay easy to read at 11 and 12px
+  --line: #e8e8e8;  // rules, and the fill behind code
+  --red: #dc0000;   // 5.1:1. Pure red is only 3.9:1 on --bg, too faint for the small red labels.
+  --strong: #000;   // bold text in posts: a step darker than --fg
   --display: "Gambarino", ui-serif, Georgia, serif;
   --mono: "Lilex", ui-monospace, "SF Mono", Menlo, monospace;
   // Type scale: every font size in the theme is one of these. In rem, so text follows the reader's
@@ -24,7 +26,7 @@
   --edge: 32px;
   --col: 53.333vw;
   --date-room: 262px;
-  color-scheme: dark;
+  color-scheme: light; // the theme-color tag in _includes/head.html repeats --bg
 }
 
 @media (max-width: 1199px) {
